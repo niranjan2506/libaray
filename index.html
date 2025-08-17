@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Gallery</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #ece9e6, #ffffff);
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.5rem;
+      color: #222;
+      margin-bottom: 10px;
+    }
+    h1::after {
+      content: "";
+      display: block;
+      width: 60%;
+      height: 4px;
+      background: linear-gradient(to right, #6a11cb, #2575fc);
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      margin: 40px auto;
+      max-width: 1200px;
+    }
+
+    .book {
+      background: white;
+      padding: 15px;
+      border-radius: 15px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: all 0.3s ease;
+    }
+    .book:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+    }
+
+    .book img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 12px;
+      transition: transform 0.3s ease;
+    }
+    .book:hover img {
+      transform: scale(1.05);
+    }
+
+    .book h3 {
+      margin: 10px 0 6px;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #444;
+      line-height: 1.4;
+    }
+
+    .rating {
+      color: gold;
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      font-weight: bold;
+      color: #2d89ef;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .book input[type="checkbox"] {
+      margin-top: 8px;
+      transform: scale(1.2);
+    }
+
+    .invoice-btn {
+      display: block;
+      margin: 20px auto;
+      padding: 12px 20px;
+      background: linear-gradient(90deg, #6a11cb, #2575fc);
+      color: white;
+      font-size: 1rem;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .invoice-btn:hover {
+      background: linear-gradient(90deg, #2575fc, #6a11cb);
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <h1>📚 Book Gallery</h1>
+  <div class="gallery">
+
+    <div class="book">
+      <img src="IMG-20250817-WA0006.jpg" alt="The 7 Habits">
+      <h3>The 7 Habits of Highly Effective People</h3>
+      <div class="rating">⭐⭐⭐⭐⭐</div>
+      <span class="price" data-price="500">₹500</span>
+      <label><input type="checkbox" value="The 7 Habits of Highly Effective People"> Select</label>
+    </div>
+
+    <div class="book">
+      <img src="IMG-20250817-WA0007.jpg" alt="1984">
+      <h3>1984</h3>
+      <div class="rating">⭐⭐⭐⭐</div>
+      <span class="price" data-price="350">₹350</span>
+      <label><input type="checkbox" value="1984"> Select</label>
+    </div>
+
+    <div class="book">
+      <img src="IMG-20250817-WA0008.jpg" alt="A Brief History of Time">
+      <h3>A Brief History of Time</h3>
+      <div class="rating">⭐⭐⭐⭐⭐</div>
+      <span class="price" data-price="600">₹600</span>
+      <label><input type="checkbox" value="A Brief History of Time"> Select</label>
+    </div>
+
+    <div class="book">
+      <img src="IMG-20250817-WA0009.jpg" alt="The Alchemist">
+      <h3>The Alchemist</h3>
+      <div class="rating">⭐⭐⭐⭐</div>
+      <span class="price" data-price="400">₹400</span>
+      <label><input type="checkbox" value="The Alchemist"> Select</label>
+    </div>
+
+    <div class="book">
+      <img src="IMG-20250817-WA0010.jpg" alt="Atomic Habits">
+      <h3>Atomic Habits</h3>
+      <div class="rating">⭐⭐⭐⭐⭐</div>
+      <span class="price" data-price="550">₹550</span>
+      <label><input type="checkbox" value="Atomic Habits"> Select</label>
+    </div>
+
+    <div class="book">
+      <img src="IMG-20250817-WA0011.jpg" alt="Becoming">
+      <h3>Becoming</h3>
+      <div class="rating">⭐⭐⭐⭐</div>
+      <span class="price" data-price="450">₹450</span>
+      <label><input type="checkbox" value="Becoming"> Select</label>
+    </div>
+
+    <div class="book">
+      <img src="IMG-20250817-WA0012.jpg" alt="Cosmos">
+      <h3>Cosmos</h3>
+      <div class="rating">⭐⭐⭐⭐⭐</div>
+      <span class="price" data-price="700">₹700</span>
+      <label><input type="checkbox" value="Cosmos"> Select</label>
+    </div>
+
+    <div class="book">
+      <img src="IMG-20250817-WA0013.jpg" alt="Harry Potter">
+      <h3>Harry Potter</h3>
+      <div class="rating">⭐⭐⭐⭐⭐</div>
+      <span class="price" data-price="800">₹800</span>
+      <label><input type="checkbox" value="Harry Potter"> Select</label>
+    </div>
+
+    <div class="book">
+      <img src="IMG-20250817-WA0014.jpg" alt="Educated">
+      <h3>Educated</h3>
+      <div class="rating">⭐⭐⭐⭐</div>
+      <span class="price" data-price="500">₹500</span>
+      <label><input type="checkbox" value="Educated"> Select</label>
+    </div>
+
+    <div class="book">
+      <img src="IMG-20250817-WA0015.jpg" alt="The Gene">
+      <h3>The Gene</h3>
+      <div class="rating">⭐⭐⭐⭐⭐</div>
+      <span class="price" data-price="650">₹650</span>
+      <label><input type="checkbox" value="The Gene"> Select</label>
+    </div>
+
+  </div>
+
+  <button class="invoice-btn" onclick="generateInvoice()">🧾 Download Invoice</button>
+
+  <script>
+    function generateInvoice() {
+      const selectedBooks = document.querySelectorAll(".book input[type='checkbox']:checked");
+      if (selectedBooks.length === 0) {
+        alert("Please select at least one book!");
+        return;
+      }
+
+      let invoice = "📚 Book Store Invoice\n\n";
+      let total = 0;
+
+      selectedBooks.forEach(book => {
+        const bookCard = book.closest(".book");
+        const title = book.value;
+        const price = parseInt(bookCard.querySelector(".price").getAttribute("data-price"));
+        invoice += `${title} - ₹${price}\n`;
+        total += price;
+      });
+
+      invoice += "\n-------------------------\n";
+      invoice += `Total: ₹${total}\n`;
+      invoice += "Thank you for your purchase!";
+
+      // Download invoice as a text file
+      const blob = new Blob([invoice], { type: "text/plain" });
+      const link = document.createElement("a");
+      link.href = URL.createObjectURL(blob);
+      link.download = "invoice.txt";
+      link.click();
+    }
+  </script>
+</body>
+</html>
